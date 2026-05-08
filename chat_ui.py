@@ -80,7 +80,7 @@ class ChatInterface():
             }
         </style>
         """
-        initial_msg = np.random.choice(['Что нового?', 'Как настроение?', 'Чем могу помочь?', 'Я знаю, что вы сделали прошлым летом'], p=[0.33, 0.33, 0.335, 0.005])
+        initial_msg = np.random.choice(['Что нового?', 'Как настроение?', 'Чем могу помочь?'], p=[0.33, 0.33, 0.34])
         
         self.chat_html.value = f"""
         {self.style}
